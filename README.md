@@ -23,6 +23,4 @@ python -m http.server 5000
 
 ## Terminal demo
 
-Open [`pages/terminal.html`](pages/terminal.html). Run `ls` to list all desktop apps or `open <app name>` to launch one in the terminal window (for example, `open calculator`).
-
-The terminal is simulated and does not execute operating-system commands.
+Open [`pages/terminal.html`](pages/terminal.html) and run `help` to see the available commands. Python runs in Pyodide with an isolated virtual filesystem; it cannot access host files or execute operating-system commands. Packages from the embedded Pyodide index can be installed when the browser can reach the official CDN. Matplotlib plots and supported PNG images display inline.
